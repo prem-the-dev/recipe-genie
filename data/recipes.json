@@ -1,0 +1,104 @@
+[
+  {
+    "name": "Scrambled Eggs",
+    "ingredients": ["eggs", "milk", "butter", "salt", "pepper"],
+    "steps": [
+      "Beat eggs with a splash of milk, salt and pepper.",
+      "Melt butter in a pan over low heat.",
+      "Pour in eggs and stir gently until just set.",
+      "Serve warm."
+    ]
+  },
+  {
+    "name": "Pancakes",
+    "ingredients": ["flour", "milk", "eggs", "butter", "sugar", "baking powder"],
+    "steps": [
+      "Mix dry ingredients: flour, sugar, baking powder.",
+      "Whisk in milk, egg and melted butter.",
+      "Cook spoonfuls on a buttered pan until bubbly, flip, finish."
+    ]
+  },
+  {
+    "name": "Grilled Cheese Sandwich",
+    "ingredients": ["bread", "cheese", "butter"],
+    "steps": [
+      "Butter the outside of two bread slices.",
+      "Place cheese between them.",
+      "Grill in a pan until golden and the cheese melts."
+    ]
+  },
+  {
+    "name": "Tomato Pasta",
+    "ingredients": ["pasta", "tomato", "garlic", "olive oil", "salt"],
+    "steps": [
+      "Boil pasta until al dente.",
+      "Saute garlic in olive oil, add chopped tomato and salt.",
+      "Toss pasta in the sauce."
+    ]
+  },
+  {
+    "name": "Omelette",
+    "ingredients": ["eggs", "cheese", "butter", "salt", "pepper"],
+    "steps": [
+      "Beat eggs with salt and pepper.",
+      "Cook in buttered pan, add cheese, fold and slide out."
+    ]
+  },
+  {
+    "name": "Banana Smoothie",
+    "ingredients": ["banana", "milk", "honey"],
+    "steps": [
+      "Blend banana, milk and honey until smooth."
+    ]
+  },
+  {
+    "name": "Garlic Bread",
+    "ingredients": ["bread", "garlic", "butter"],
+    "steps": [
+      "Mix butter with minced garlic.",
+      "Spread on bread and toast until crisp."
+    ]
+  },
+  {
+    "name": "Vegetable Soup",
+    "ingredients": ["carrot", "potato", "onion", "garlic", "water", "salt"],
+    "steps": [
+      "Dice vegetables and saute onion and garlic.",
+      "Add remaining vegetables and water, simmer until tender.",
+      "Season with salt."
+    ]
+  },
+  {
+    "name": "Fried Rice",
+    "ingredients": ["rice", "egg", "soy sauce", "onion", "oil"],
+    "steps": [
+      "Heat oil, fry onion, push aside and scramble egg.",
+      "Add cooked rice and soy sauce, stir-fry."
+    ]
+  },
+  {
+    "name": "Avocado Toast",
+    "ingredients": ["bread", "avocado", "salt", "lemon"],
+    "steps": [
+      "Mash avocado with salt and a squeeze of lemon.",
+      "Spread on toasted bread."
+    ]
+  },
+  {
+    "name": "Peanut Butter Cookies",
+    "ingredients": ["peanut butter", "flour", "sugar", "egg", "butter"],
+    "steps": [
+      "Cream peanut butter, sugar, egg and melted butter.",
+      "Fold in flour, drop spoonfuls on a tray.",
+      "Bake at 180C for 10 minutes."
+    ]
+  },
+  {
+    "name": "Cucumber Salad",
+    "ingredients": ["cucumber", "lemon", "salt", "olive oil"],
+    "steps": [
+      "Slice cucumber thinly.",
+      "Dress with lemon, salt and olive oil."
+    ]
+  }
+]
